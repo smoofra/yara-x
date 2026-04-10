@@ -4992,6 +4992,7 @@ dependencies = [
  "yara-x-parser",
  "yara-x-proto-json",
  "yara-x-proto-yaml",
+ "zip",
 ]
 
 [[package]]

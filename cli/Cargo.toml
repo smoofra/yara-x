@@ -70,6 +70,7 @@ yara-x-proto-json = { workspace = true }
 yara-x-fmt = { workspace = true }
 
 chardetng = "0.1.17"
+zip = { workspace = true, features = ["deflate"] }
 crossbeam = "0.8.4"
 crossterm = "0.29.0"
 dunce = "1.0.5"

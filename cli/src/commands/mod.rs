@@ -7,6 +7,7 @@ mod dump;
 mod fix;
 mod fmt;
 mod scan;
+mod scan_zip;
 
 pub use check::*;
 pub use compile::*;
@@ -18,6 +19,7 @@ pub use dump::*;
 pub use fix::*;
 pub use fmt::*;
 pub use scan::*;
+pub use scan_zip::*;
 
 use std::borrow::Cow;
 use std::fs;
@@ -64,6 +66,7 @@ pub fn cli() -> Command {
         .subcommand_required(true)
         .subcommands(vec![
             commands::scan(),
+            commands::scan_zip(),
             commands::compile(),
             commands::check(),
             #[cfg(feature = "debug-cmd")]
